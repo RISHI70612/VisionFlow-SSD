@@ -1,65 +1,34 @@
-# Real-Time-Object-Detection-With-OpenCV
+# VisionFlow-SSD
 
-### Introduction
+**VisionFlow-SSD** is a lightweight, real-time object detection system powered by OpenCV and MobileNet-SSD. It uses a pre-trained Caffe model to detect 20+ classes of objects (like people, cars, birds, and more) directly from your webcam feed.
 
-This project aims to do real-time object detection through a laptop camera or webcam using OpenCV and MobileNetSSD. The idea is to loop over each frame of the video stream, detect objects like person, chair, dog, etc. and bound each detection in a box.
-Here, we will go through the steps required for setting up the project and some explanation about the code.
+![Demo](real_time_output_gif/real_time_output.gif)
 
-**Hi!**
+## 🚀 Getting Started
 
-![alt text](https://github.com/Surya-Murali/Real-Time-Object-Detection-With-OpenCV/blob/master/real_time_output_gif/real_time_output.gif)
+Follow these simple steps to run the project on your machine.
 
-### How to run this code?
+### 1. Prerequisites
+Make sure you have Python installed. You will need to install a few dependencies:
 
-**Step 1:** Create a directory in your local machine and cd into it
-
-```
-mkdir ~/Desktop/opencv_project
-cd ~/Desktop/opencv_project
+```bash
+pip install opencv-python opencv-contrib-python imutils matplotlib
 ```
 
-**Step 2:** Clone the repository and cd into the folder:
+### 2. Run the Project
+Navigate to the project directory and run the following command in your terminal:
 
-```
-git clone https://github.com/Surya-Murali/Real-Time-Object-Detection-With-OpenCV.git
-cd Real-Time-Object-Detection-With-OpenCV
-```
-**Step 3:** Install all the necessary libraries. I used MacOS for this project. These are some of the libraries I had to install:
-
-```
-brew install opencv
-pip install opencv-python
-pip install opencv-contrib-python
-pip install opencv-python-headless
-pip install opencv-contrib-python-headless
-pip install matplotlib
-pip install imutils
-```
-
-Make sure to download and install opencv and and opencv-contrib releases for OpenCV 3.3. This ensures that the deep neural network (dnn) module is installed. You must have OpenCV 3.3 (or newer) to run this code.
-
-**Step 4:** Make sure you have your video devices connected (e.g. Webcam, FaceTime HD Camera, etc.). You can list them by typing this in your terminal
-
-```
-system_profiler SPCameraDataType
-system_profiler SPCameraDataType | grep "^    [^ ]" | sed "s/    //" | sed "s/://"
-```
-
-**Step 5:** To start your video stream and real-time object detection, run the following command:
-
-```
+```bash
 python real_time_object_detection.py --prototxt MobileNetSSD_deploy.prototxt.txt --model MobileNetSSD_deploy.caffemodel
 ```
 
-**Step 6:** If you need any help regarding the arguments you pass, try:
+### 3. Controls
+*   **To Exit**: Click on the video window to focus it, then press the **`q`** key.
 
-```
-python real_time_object_detection.py --help
-```
+## 🧠 How It Works
+*   **Model**: MobileNet-SSD (Single Shot Detector)
+*   **Library**: OpenCV (dnn module)
+*   **Input**: Webcam / Video Stream
 
-### References and Useful Links
-
-* https://github.com/chuanqi305/MobileNet-SSD
-* https://github.com/opencv/opencv
-* https://www.pyimagesearch.com/2017/11/06/deep-learning-opencvs-blobfromimage-works/
-* https://github.com/jrosebr1/imutils
+## 📄 License
+This project uses the MobileNet-SSD model. Please refer to `LICENSE` for more details.

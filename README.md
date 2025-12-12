@@ -2,7 +2,7 @@
 
 **VisionFlow-SSD** is a lightweight, real-time object detection system powered by OpenCV and MobileNet-SSD. It uses a pre-trained Caffe model to detect 20+ classes of objects (like people, cars, birds, and more) directly from your webcam feed.
 
-![Demo](real_time_output_gif/real_time_output.gif)
+
 
 ## 🚀 Getting Started
 
